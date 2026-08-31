@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <img src="assets/identity-light.svg" alt="Basil Al-Farra — AI Automation Engineer, Khan Younis, Gaza. LLM orchestration stack: Python, FastAPI, Pydantic, Anthropic, OpenAI, Gemini, ChromaDB. Contact: LinkedIn, Email, ScholarForge." width="100%">
+  <img src="assets/identity-light.svg" alt="Basil Al-Farra - AI Automation Engineer, Khan Younis, Gaza. LLM orchestration stack: Python, FastAPI, Pydantic, Anthropic, OpenAI, Gemini, ChromaDB. Contact: LinkedIn, Email, ScholarForge." width="100%">
 </picture>
 
 **Also shipped in production:** `Laravel` · `CodeIgniter` · `Angular` · `RESTful APIs` · `SQL optimization` — **Tooling:** `Git` · `Docker` · `Figma`
@@ -9,7 +9,7 @@
 
 ### `ABOUT`
 
-I design and ship LLM-orchestration systems — pipelines where multiple specialized agents, not a single prompt, produce work that has to survive scrutiny. My background spans backend engineering (Laravel, CodeIgniter, Angular), an MBA in IT & Communication (TAG-GDU), and several years of freelance academic consulting — building CVs, motivation letters, and application strategy for scholarship applicants under real committee-level pressure.
+I design and ship LLM-orchestration systems - pipelines where multiple specialized agents, not a single prompt, produce work that has to survive scrutiny. My background spans backend engineering (Laravel, CodeIgniter, Angular), an MBA in IT & Communication (TAG-GDU), and several years of freelance academic consulting - building CVs, motivation letters, and application strategy for scholarship applicants under real committee-level pressure.
 
 That last part isn't incidental. It's where ScholarForge came from.
 
@@ -27,7 +27,7 @@ I build and ship from Khan Younis, Gaza, under active infrastructure constraints
 
 **The approach:** a 10-agent orchestration pipeline that reverse-engineers a scholarship's actual evaluation rubric, selects which parts of an applicant's story serve *that specific application*, generates documents against the rubric instead of a template, and puts every claim through a hostile-reviewer simulation before it reaches the applicant.
 
-**Where it actually stands right now** — no rounding up:
+**Where it actually stands right now** - no rounding up:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-board-dark.svg">
