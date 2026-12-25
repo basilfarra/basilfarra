@@ -9,7 +9,7 @@
 
 ### `ABOUT`
 
-I design and ship LLM-orchestration systems - pipelines where multiple specialized agents, not a single prompt, produce work that has to survive scrutiny. My background spans backend engineering (Laravel, CodeIgniter, Angular), an MBA in IT & Communication (TAG-GDU), and several years of freelance academic consulting - building CVs, motivation letters, and application strategy for scholarship applicants under real committee-level pressure.
+I design and ship LLM-orchestration systems - pipelines where multiple specialized agents, not a single prompt, produce work that has to survive scrutiny. My background spans backend engineering (Laravel, CodeIgniter, Angular) and several years of freelance academic consulting - building CVs, motivation letters, and application strategy for scholarship applicants under real committee-level pressure.
 
 That last part isn't incidental. It's where ScholarForge came from.
 
