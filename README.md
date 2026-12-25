@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <img src="assets/identity-light.svg" alt="Basil Al-Farra - AI Automation Engineer, Khan Younis, Gaza. LLM orchestration stack: Python, FastAPI, Pydantic, Anthropic, OpenAI, Gemini, ChromaDB. Contact: LinkedIn, Email, ScholarForge." width="100%">
+  <img src="assets/identity-light.svg" alt="Basil Al-Farra - AI Automation Engineer, Khan Younis, Gaza. LLM orchestration stack: Python, Pydantic, Anthropic, httpx, pytest. Contact: LinkedIn, Email, ScholarForge." width="100%">
 </picture>
 
 **Also shipped in production:** `Laravel` · `CodeIgniter` · `Angular` · `RESTful APIs` · `SQL optimization` — **Tooling:** `Git` · `Docker` · `Figma`
@@ -31,12 +31,12 @@ I build and ship from Khan Younis, Gaza, under active infrastructure constraints
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/status-board-dark.svg">
-  <img src="assets/status-board-light.svg" alt="Build status — architecture, schemas and agent base class done; Profile Ingestion and Scholarship Analysis agents done; Narrative Selection in progress; agents 4 through 10 planned" width="100%">
+  <img src="assets/status-board-light.svg" alt="Build status — architecture, schemas and agent base class done; Profile Ingestion, Scholarship Analysis and Narrative Selection agents done; evidence check done; agents 4 through 10 planned" width="100%">
 </picture>
 
 Full architecture, agent specs, and roadmap are documented in the [repo itself](https://github.com/basilfarra/Scholar-Forge) — I keep it honest there on purpose, including what's *not* built yet.
 
-**Why I'm building it:** I've done this work by hand. Over the past several months I supported 30+ students through competitive scholarship applications — manually orchestrating multiple LLMs in parallel, comparing outputs, catching hallucinations, iterating until a document could survive committee scrutiny. ScholarForge encodes that process into software instead of repeating it by hand every time.
+**Why I'm building it:** I've done this work by hand. Over the past several months I supported 46 applicants through competitive scholarship applications — manually orchestrating multiple LLMs in parallel, comparing outputs, catching hallucinations, iterating until a document could survive committee scrutiny. ScholarForge encodes that process into software instead of repeating it by hand every time.
 
 ---
 

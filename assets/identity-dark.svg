@@ -18,7 +18,7 @@
 
   <!-- ============ SECTION A — identity ============ -->
   <text x="852" y="42" text-anchor="end" font-size="11" letter-spacing="2" fill="#6E7681">STATUS · ACTIVE_DEVELOPMENT</text>
-  <text x="852" y="60" text-anchor="end" font-size="11" letter-spacing="2" fill="#6E7681">SCHOLARFORGE · 02/10 AGENTS</text>
+  <text x="852" y="60" text-anchor="end" font-size="11" letter-spacing="2" fill="#6E7681">SCHOLARFORGE · 03/10 AGENTS</text>
 
   <text x="60" y="138" font-size="34" font-weight="700" letter-spacing="5" textLength="350" lengthAdjust="spacingAndGlyphs" fill="#E6EDF3">BASIL AL-FARRA</text>
   <rect x="420" y="112" width="12" height="28" fill="#2DE1C7"/>
@@ -39,45 +39,37 @@
     <path d="M860,84 L872,90 L860,96 Z" fill="#2DE1C7"/>
 
     <g fill="#2DE1C7">
-      <circle cx="154" cy="90" r="2"/>
-      <circle cx="282.5" cy="90" r="2"/>
-      <circle cx="411" cy="90" r="2"/>
-      <circle cx="539" cy="90" r="2"/>
-      <circle cx="667.5" cy="90" r="2"/>
-      <circle cx="796" cy="90" r="2"/>
+      <circle cx="187.125" cy="90" r="2"/>
+      <circle cx="357.375" cy="90" r="2"/>
+      <circle cx="527.625" cy="90" r="2"/>
+      <circle cx="697.875" cy="90" r="2"/>
     </g>
 
     <g stroke="#6E7681" stroke-width="1.2" fill="#0D1117">
-      <rect x="47" y="66" width="86" height="48" rx="2"/>
-      <rect x="175" y="66" width="86" height="48" rx="2"/>
-      <rect x="304" y="66" width="86" height="48" rx="2"/>
-      <rect x="432" y="66" width="86" height="48" rx="2"/>
-      <rect x="560" y="66" width="86" height="48" rx="2"/>
-      <rect x="689" y="66" width="86" height="48" rx="2"/>
-      <rect x="817" y="66" width="86" height="48" rx="2"/>
+      <rect x="47" y="66" width="110" height="48" rx="2"/>
+      <rect x="217.25" y="66" width="110" height="48" rx="2"/>
+      <rect x="387.5" y="66" width="110" height="48" rx="2"/>
+      <rect x="557.75" y="66" width="110" height="48" rx="2"/>
+      <rect x="728" y="66" width="110" height="48" rx="2"/>
     </g>
 
     <g text-anchor="middle" fill="#6E7681" font-size="9" letter-spacing="1">
-      <text x="90" y="80">01</text>
-      <text x="218" y="80">02</text>
-      <text x="347" y="80">03</text>
-      <text x="475" y="80">04</text>
-      <text x="603" y="80">05</text>
-      <text x="732" y="80">06</text>
-      <text x="860" y="80">07</text>
+      <text x="102" y="80">01</text>
+      <text x="272.25" y="80">02</text>
+      <text x="442.5" y="80">03</text>
+      <text x="612.75" y="80">04</text>
+      <text x="783" y="80">05</text>
     </g>
 
     <g text-anchor="middle" fill="#E6EDF3" font-size="11.5" letter-spacing="0.5">
-      <text x="90" y="100">PYTHON</text>
-      <text x="218" y="100">FASTAPI</text>
-      <text x="347" y="100">PYDANTIC</text>
-      <text x="475" y="100">ANTHROPIC</text>
-      <text x="603" y="100">OPENAI</text>
-      <text x="732" y="100">GEMINI</text>
-      <text x="860" y="100">CHROMADB</text>
+      <text x="102" y="100">PYTHON</text>
+      <text x="272.25" y="100">PYDANTIC</text>
+      <text x="442.5" y="100">ANTHROPIC</text>
+      <text x="612.75" y="100">HTTPX</text>
+      <text x="783" y="100">PYTEST</text>
     </g>
 
-    <text x="40" y="140" font-size="11" letter-spacing="0.5" fill="#6E7681">provider-agnostic routing · schema-enforced agent contracts</text>
+    <text x="40" y="140" font-size="11" letter-spacing="0.5" fill="#6E7681">schema-enforced agent contracts · quotations verified in code</text>
   </g>
 
   <line x1="60" y1="430" x2="840" y2="430" stroke="#6E7681" stroke-width="0.75" opacity="0.5"/>
